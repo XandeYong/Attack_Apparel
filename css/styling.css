@@ -1,0 +1,197 @@
+
+/* padding */
+  
+.paddingless {
+    padding: 0;
+}
+
+.paddingless-top {
+    padding-top:0;
+}
+
+
+
+/* margin */
+
+.marginless {
+    margin: 0;
+}
+  
+.margin-top-1 {
+    margin-top: 56px;
+}
+
+.mt-c-1px {
+    margin-top: 1px;
+}
+
+.margin-bottom-40 {
+    margin-bottom: 40px;
+}
+
+.margin-bottom-20 {
+    margin-bottom: 20px;
+}
+
+.m-left {
+    margin: auto auto auto 0;
+}
+
+.m-right {
+    margin: auto 0 auto auto;
+}
+
+.mx-c-5px {
+    margin: 5px 0px;
+}
+
+
+
+/* color & bg-color */
+
+.bg-less {
+    background-color: transparent;
+}
+
+.bg-color-white {
+    background-color: white;
+}
+
+.bg-color-1 {
+    background-color: rgba(238,131,131,0.4);
+}
+
+.c-1 {
+    color: gold;
+}
+
+.c-green {
+    color: green;
+}
+
+.c-red {
+    color: red;
+}
+
+.c-crimson {
+    color: crimson;
+}
+
+.c-grey {
+    color: grey;
+}
+
+.c-black {
+    color: black;
+}
+
+.c-white {
+    color: white;
+}
+
+
+/* font */
+
+.fs-c-18px {
+    font-size: 18px;
+}
+
+
+
+/* border */
+
+.borderless {
+    border: 0;
+}
+
+.borderless-top {
+    border-top: 0;
+}
+
+.borderless-bottom {
+    border-bottom: 0;
+}
+
+.borderless-left {
+    border-left: 0;
+}
+
+.borderless-right {
+    border-right: 0;
+}
+
+.bb-1 {
+    border-bottom: 3px solid black;
+}
+
+.bb-2 {
+    border-bottom: 5px solid orange;
+}
+
+.bb-3 {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.border-1 {
+    border: 1px solid black;
+}
+
+.border-2 {
+    border: 2px solid black;
+}
+
+.border-3 {
+    border: 8px solid firebrick;
+}
+
+.border-4 {
+    border: 8px solid #db20208f;
+}
+
+.border-5 {
+    border: 2px solid navajowhite;
+}
+
+.border-dotted-top-1 {
+    border-top: 5px dashed black;
+}
+
+.border-dotted-1 {
+    border-bottom: 4px dashed brown;
+}
+
+
+
+/* special */
+@media only screen and (min-width:1200px) {
+  .plc-1 {
+    padding-left: 3rem;
+  }
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.logo-color:hover {
+    color: #cd0100 !important;
+}
+
+
+.w-fit {
+    width: fit-content;
+}
+
+.hr-2 {
+    border-top: 5px solid black;
+}
+
+/* remove focus outline & shadow */
+.focusless, .focusless:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.mw-c-1 {
+    max-width: 540px;
+}

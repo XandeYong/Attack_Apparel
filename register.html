@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Attack Apparel</title>
+
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/login.css" rel="stylesheet">
+    <link href="css/styling.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand logo-color" href="shop.html">Attack Apparel</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a href="home.html" class="nav-link">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                      </li>
+                      <li class="nav-item">
+                        <a href="event.html" class="nav-link">Event</a>
+                      </li>
+                      <li class="nav-item plc-1">
+                        <a href="login.html" class="nav-link">Login</a>
+                      </li>
+                      <li class="nav-item active">
+                        <a href="register.html" class="nav-link">Register</a>
+                        <span class="sr-only">(current)</span>
+                      </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Register -->
+    <div class="container l-h">
+        <div class="row h-75">
+            <div class="col-lg-4 col-md-8 col-sm-8 col-xs-12 mx-auto my-5">
+                <form action="signin.php" method="POST">
+                    <fieldset>
+                        <h1 class="ml-4rem mb-5">Register</h1>
+                        <div class="form-group">
+                            <label class="control-label" for="textinput">Username</label>
+                            <input name="name" type="text" placeholder="Username" required=""
+                                class="form-control input-md">
+                        </div>
+                        <div class="form-group">
+                            <label class="control-label" for="pw">Password</label>
+                            <input name="pw" type="password" placeholder="Password" required=""
+                                class="form-control input-md">
+                        </div>
+                        <div class="form-group">
+                            <label class="control-label" for=""></label>
+                            <button type="submit" class="btn btn-success ml-8rem mt-2">Submit</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-md-8 col-sm-8 col-xs-12 mx-auto my-5">
+                <div>
+                    <h6 class="ml-1rem">Already have an account?
+                        <a href="login.html" type="button" class="btn btn-outline-secondary ml-1rem">Login</a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 bg-dark">
+        <div class="container">
+            <p class="m-0 text-center text-white">Copyright &copy; <a href="home.html">Attack Apparel</a> 2020</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

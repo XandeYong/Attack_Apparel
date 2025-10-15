@@ -1,0 +1,90 @@
+body {
+  padding-top: 56px;
+}
+
+.banner {
+  border-bottom:3px solid black;
+}
+  
+.icon {
+  padding-top: 5rem;
+  padding-left: 2rem;
+}
+
+.hr-1 {
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  border-top: 5px solid black;
+}
+
+#map {
+  width: 100%;
+  height: 400px;
+  background-color: grey;
+}
+  
+.line {
+  border-top: 5px dotted black;
+}
+
+.bd-1 {
+  border:10px double black;
+}
+
+.content {
+  margin-left: 0.3rem;
+}
+
+@media only screen and (min-width:1200px) {
+  .card-2 {
+    width: 280px;
+  }
+  
+  .hr-1 {
+    width: 1200px;
+  }
+
+  .plc-1 {
+    padding-left: 3rem;
+  }
+}
+
+@media only screen and (max-width:1199px) and (min-width:991px) {
+  .card-2 {
+    width: 237px;
+  }
+
+  .hr-1 {
+    width: 1000px;
+  }
+}
+
+@media only screen and (max-width:991px) and (min-width:787px) {
+  .card-2 {
+    width: 180px;
+  }
+
+  .fs {
+    font-size: 18px;
+  }
+
+  .hr-1 {
+    width: 800px;
+  }
+}
+
+@media only screen and (max-width:787px) and (min-width: 575px) {
+  .fs {
+    font-size: 13px;
+  }
+
+  .hr-1 {
+    width: 600px;
+  }
+}
+
+@media only screen and (max-width:991px) {
+  .no-p {
+    padding: 0;
+  }
+}

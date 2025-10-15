@@ -1,0 +1,95 @@
+body {
+    padding-top: 56px;
+}
+
+.display-cloth {
+    height: 338px;
+}
+
+.bg-color {
+    background-color: white;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.search-color {
+    color: black;
+    background-color: rgba(255,0,0,0.36);
+}
+
+.text-1:hover {
+    color: grey;
+    text-decoration: underline;
+}
+
+.minus-btn {
+    padding-top: 5px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.add-btn {
+    padding-top: 5px;
+    padding-bottom: 4px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.quantity-number {
+    width: 35px;
+}
+
+.quantity-number::-webkit-outer-spin-button, .quantity-number::-webkit-inner-spin-button {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.delete-button, .delete-button:focus {
+    float: right;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: transparent;
+    border: 0;
+    outline: 0;
+}
+
+.delete-icon, .delete-icon:focus {
+    color: black;
+    outline: 0;
+}
+
+#delete-sm {
+    display: none;
+}
+.delete-button-sm {
+    padding-bottom: 3px;
+    padding-top: 3px;
+}
+
+.close:focus {
+    outline: 0;
+}
+
+.mw-c-1 {
+    max-width: 540px;
+}
+
+@media only screen and (min-width:1460px) {
+    .slide-image {
+        height: 586.50px;
+    }
+}
+
+@media only screen and (max-width:575.5px) {
+    #delete-lg {
+        display: none;
+    }
+    #delete-sm {
+        display: block;
+    }
+    .w-c-100 {
+        width: 100%;
+    }
+}

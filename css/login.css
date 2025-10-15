@@ -1,0 +1,49 @@
+body {
+    padding-top: 56px;
+}
+
+.l-h {
+    height: 546px;
+}
+
+.ml-8rem {
+    margin-left: 8rem;
+}
+
+.ml-1rem {
+    margin-left: 1rem;
+}
+
+.ml-4rem {
+    margin-left: 6rem;
+}
+
+@media only screen and (max-width:1200px) and (min-width:991px) {
+    .ml-8rem {
+        margin-left: 6rem;
+    }
+    .ml-1rem {
+        margin-left: 0rem;
+    }
+    .ml-4rem {
+        margin-left: 5rem;
+    }
+}
+
+@media only screen and (max-width:360px) {
+    .ml-8rem {
+        margin-left: 2rem;
+    }
+    .ml-4rem {
+        margin-left: 2rem;
+    }
+}
+
+@media only screen and (max-width:170px) {
+    .ml-8rem {
+        margin-left: 0rem;
+    }
+    .ml-4rem {
+        margin-left: 0rem;
+    }
+}

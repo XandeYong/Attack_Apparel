@@ -1,0 +1,22 @@
+body {
+  padding-top: 56px;
+}
+
+.fs-c-1 {
+    font-size: 70px;
+}
+
+.btn-c-1 {
+    background-color: white;
+    color: black;
+    padding: 13px;
+    border-style: solid;
+}
+
+.total-c-1 {
+    z-index: -1;
+}
+
+.ml-c-1 {
+    margin-left: 2px;
+}
