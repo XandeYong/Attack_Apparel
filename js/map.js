@@ -11,17 +11,3 @@ var map = new mapboxgl.Map({
 var marker = new mapboxgl.Marker()
     .setLngLat([103.67069, 1.51755])
     .addTo(map);
-
-
-
-/* Google Map
-  <script defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDyUCA0uIAGbOeXwFNbjvzKXPCnpUwqcGg&callback=initMap"></script>
-
-function initMap() {
-  var uluru = { lat: 1.517595, lng: 103.670795 }; //1.517595, 103.670795
-
-  var map = new google.maps.Map(document.getElementById('map'), { zoom: 17.3, center: uluru });
-
-  var marker = new google.maps.Marker({ position: uluru, map: map });
-}
-*/
